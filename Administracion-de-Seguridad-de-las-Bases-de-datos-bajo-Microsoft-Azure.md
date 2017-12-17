@@ -1,1 +1,2 @@
 # Configuracion del firewall para conectarse a una Base de datos SQL Server.
+![](https://github.com/juanluis2017/Azure-SQL-firewall-Database/blob/master/images/SQl%20Database%20azure%20Portal%2001.png)
